@@ -24,6 +24,7 @@
 -keep class io.flutter.view.** { *; }
 -keep class io.flutter.** { *; }
 -keep class io.flutter.plugins.** { *; }
+-dontwarn com.google.android.play.core.**
 
 # Keep native VPN service & WorkManager entrypoints referenced in Manifest/reflection
 -keep class com.vpnhmpri.vpn_hm_pri.MainActivity { *; }
