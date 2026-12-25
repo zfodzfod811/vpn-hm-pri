@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VPN HM PRI</string>
+    <string name="vpn_notification_channel">VPN Connection Status</string>
+    <string name="vpn_notification_connected">Connected — Encrypted tunnel active</string>
+    <string name="vpn_notification_connecting">Connecting securely…</string>
+    <string name="vpn_notification_reconnecting">Reconnecting — Traffic protected</string>
+    <string name="vpn_action_disconnect">Disconnect</string>
+</resources>

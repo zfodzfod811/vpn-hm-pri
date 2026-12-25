@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  VPN HM PRI — Network Security Configuration
+  * Strictly forbids cleartext HTTP traffic globally.
+  * Trusts only system Certificate Authorities (never user-installed MITM certs in release).
+  * TLS 1.2+ is enforced at OkHttp/SSLSocket level in SubscriptionSyncWorker & PinnedHttpClient.
+  * Optional SPKI SHA-256 certificate pinning is pre-wired below for your subscription endpoint.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!--
+      Optional Certificate Pinning for your remote subscription host.
+      Replace domain and base64 SPKI SHA-256 hashes with your real endpoint & backup pin,
+      and update the expiration date before publishing a production release.
+    -->
+    <!--
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">sub.vpnhmpri.example</domain>
+        <pin-set expiration="2027-12-31">
+            <pin digest="SHA-256">REPLACE_WITH_PRIMARY_SPKI_SHA256_BASE64=</pin>
+            <pin digest="SHA-256">REPLACE_WITH_BACKUP_SPKI_SHA256_BASE64=</pin>
+        </pin-set>
+    </domain-config>
+    -->
+</network-security-config>

@@ -1,0 +1,77 @@
+{
+  "version": "2026.12.25-1",
+  "updated_at": "2026-12-25T09:50:00Z",
+  "ttl_seconds": 10800,
+  "nodes": [
+    {
+      "id": "de-fra-vless-01",
+      "name": "Frankfurt Edge 01",
+      "country_code": "DE",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "protocol": "vless",
+      "host": "de-fra-1.vpn.example",
+      "port": 443,
+      "load": 18,
+      "is_available": true,
+      "credentials": {
+        "uuid": "00000000-0000-4000-8000-000000000001",
+        "flow": "xtls-rprx-vision",
+        "sni": "www.cloudflare.com",
+        "fingerprint": "chrome",
+        "publicKey": "PUBLIC_KEY_BASE64URL_REPLACE_WITH_REAL_KEY",
+        "shortId": "a1b2c3d4"
+      }
+    },
+    {
+      "id": "tr-ist-hy2-01",
+      "name": "Istanbul Turbo 01",
+      "country_code": "TR",
+      "country": "Turkey",
+      "city": "Istanbul",
+      "protocol": "hysteria2",
+      "host": "tr-ist-1.vpn.example",
+      "port": 443,
+      "load": 24,
+      "is_available": true,
+      "credentials": {
+        "password": "REPLACE_WITH_STRONG_PASSWORD",
+        "sni": "tr-ist-1.vpn.example"
+      }
+    },
+    {
+      "id": "nl-ams-trojan-01",
+      "name": "Amsterdam Core 01",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "protocol": "trojan",
+      "host": "nl-ams-1.vpn.example",
+      "port": 443,
+      "load": 29,
+      "is_available": true,
+      "credentials": {
+        "password": "REPLACE_WITH_STRONG_PASSWORD",
+        "sni": "nl-ams-1.vpn.example"
+      }
+    },
+    {
+      "id": "gb-lon-wg-01",
+      "name": "London WireGuard 01",
+      "country_code": "GB",
+      "country": "United Kingdom",
+      "city": "London",
+      "protocol": "wireguard",
+      "host": "gb-lon-1.vpn.example",
+      "port": 51820,
+      "load": 33,
+      "is_available": true,
+      "credentials": {
+        "privateKey": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "publicKey": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB=",
+        "localAddress": ["10.66.66.2/32"],
+        "mtu": 1280
+      }
+    }
+  ]
+}

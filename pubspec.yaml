@@ -1,0 +1,38 @@
+name: vpn_hm_pri
+description: "VPN HM PRI — Lightweight, hardened Android VPN client (sing-box / VLESS REALITY / Hysteria 2 / Trojan / WireGuard)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  # Lightweight reactive state management
+  flutter_riverpod: ^2.6.1
+
+  # Hardware-backed encrypted local storage (Android Keystore / EncryptedSharedPreferences)
+  flutter_secure_storage: ^9.2.4
+
+  # Minimal HTTPS client, Clash YAML parser, and SHA-256 hashing
+  http: ^1.2.2
+  yaml: ^3.1.2
+  crypto: ^3.0.6
+
+  # Optional: Uncomment to enable live camera QR scanning (adds CameraX/MLKit ~4-6 MB).
+  # Without it, manual URI/JSON/Base64 import and Android share/clipboard QR payload import remain active.
+  # mobile_scanner: ^6.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true

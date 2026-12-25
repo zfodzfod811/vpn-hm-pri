@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "provider": "VPN HM PRI",
+  "updated_at": "2026-12-25T09:00:00Z",
+  "ttl_hours": 6,
+  "countries": [
+    {
+      "code": "DE",
+      "name": "Germany",
+      "cities": [
+        {
+          "name": "Frankfurt",
+          "nodes": [
+            {
+              "id": "de-fra-vless-01",
+              "name": "Frankfurt Edge 01",
+              "host": "de-fra-1.vpn.example",
+              "port": 443,
+              "protocol": "vless_reality",
+              "load": 18,
+              "credentials": {
+                "uuid": "00000000-0000-4000-8000-000000000001",
+                "flow": "xtls-rprx-vision",
+                "sni": "www.cloudflare.com",
+                "fingerprint": "chrome",
+                "publicKey": "PUBLIC_KEY_BASE64URL_REPLACE_WITH_REAL_KEY",
+                "shortId": "a1b2c3d4"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Berlin",
+          "nodes": [
+            {
+              "id": "de-ber-hy2-01",
+              "name": "Berlin Turbo 01",
+              "host": "de-ber-1.vpn.example",
+              "port": 443,
+              "protocol": "hysteria2",
+              "load": 26,
+              "credentials": {
+                "password": "REPLACE_WITH_STRONG_PASSWORD",
+                "sni": "de-ber-1.vpn.example",
+                "obfsPassword": "REPLACE_WITH_SALAMANDER_OBFS_PASSWORD",
+                "upMbps": 50,
+                "downMbps": 250
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "cities": [
+        {
+          "name": "Istanbul",
+          "nodes": [
+            {
+              "id": "tr-ist-trojan-01",
+              "name": "Istanbul Core 01",
+              "host": "tr-ist-1.vpn.example",
+              "port": 443,
+              "protocol": "trojan",
+              "load": 22,
+              "credentials": {
+                "password": "REPLACE_WITH_STRONG_PASSWORD",
+                "sni": "tr-ist-1.vpn.example"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "cities": [
+        {
+          "name": "Amsterdam",
+          "nodes": [
+            {
+              "id": "nl-ams-wg-01",
+              "name": "Amsterdam WireGuard 01",
+              "host": "nl-ams-1.vpn.example",
+              "port": 51820,
+              "protocol": "wireguard",
+              "load": 31,
+              "credentials": {
+                "privateKey": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "publicKey": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB=",
+                "localAddress": ["10.66.66.2/32"],
+                "mtu": 1280
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false
+preferred-supported-locales:
+  - en
+  - ar
+  - tr
+  - fa
+  - ru
+  - fr
+  - es
+  - de
+  - ur

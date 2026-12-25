@@ -1,0 +1,141 @@
+{
+  "@@locale": "en",
+  "appTitle": "VPN HM PRI",
+  "navHome": "Home",
+  "navServers": "Servers",
+  "navSettings": "Settings",
+  "statusDisconnected": "Disconnected",
+  "statusConnecting": "Connecting…",
+  "statusConnected": "Protected",
+  "statusReconnecting": "Reconnecting…",
+  "tapToConnect": "Tap to Connect",
+  "tapToDisconnect": "Tap to Disconnect",
+  "smartAutoConnect": "Smart Auto-Connect (Fastest)",
+  "downloadSpeed": "Download",
+  "uploadSpeed": "Upload",
+  "durationLabel": "Duration",
+  "protocolLabel": "Protocol",
+  "selectedLocation": "Selected Location",
+  "noServerSelected": "No server selected",
+  "selectServerHint": "Choose a server or tap Smart Auto-Connect",
+  "serversTitle": "Servers",
+  "searchHint": "Search country, city, or node…",
+  "favoritesOnly": "Favorites",
+  "pingAll": "Ping All",
+  "lastUpdated": "Last updated: {time}",
+  "@lastUpdated": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "neverUpdated": "Never updated",
+  "refreshSubscription": "Refresh Subscription",
+  "importServer": "Import Server",
+  "importTitle": "Import Private Server",
+  "importHint": "Paste vless://, hysteria2://, trojan://, wg:// URI, Base64, or JSON config",
+  "importAction": "Validate & Import",
+  "scanQrHint": "Scan QR Code",
+  "qrOptionalNote": "Paste decoded QR payload or enable mobile_scanner in pubspec.yaml for live camera scanning.",
+  "importSuccess": "Imported {count} server(s) securely.",
+  "@importSuccess": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "importFailed": "Invalid or unsupported server configuration.",
+  "noServersFound": "No matching working servers.",
+  "nodesCount": "{count} nodes",
+  "@nodesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "citiesCount": "{count} cities",
+  "@citiesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "bestLatency": "{ms} ms",
+  "@bestLatency": {
+    "placeholders": {
+      "ms": { "type": "int" }
+    }
+  },
+  "settingsTitle": "Settings",
+  "sectionTunnel": "Tunnel & Protocol",
+  "sectionSubscription": "Subscription Auto-Update",
+  "sectionSecurity": "Security & Privacy",
+  "sectionAppearance": "Appearance & Language",
+  "sectionAbout": "About & Diagnostics",
+  "protocolAuto": "Auto (Recommended)",
+  "subscriptionUrl": "Subscription URL (HTTPS)",
+  "subscriptionPin": "Optional SPKI SHA-256 Pin",
+  "updateInterval": "Update Interval",
+  "everyHours": "Every {hours} hours",
+  "@everyHours": {
+    "placeholders": {
+      "hours": { "type": "int" }
+    }
+  },
+  "save": "Save",
+  "cancel": "Cancel",
+  "splitTunneling": "Split Tunneling",
+  "splitTunnelingSubtitle": "{count} app(s) bypassing VPN",
+  "@splitTunnelingSubtitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "dnsLeakProtection": "DNS Leak Protection (DoH/DoT)",
+  "dnsLeakProtectionSubtitle": "Route all DNS queries through the encrypted tunnel",
+  "ipv6LeakProtection": "Block IPv6 Leaks",
+  "ipv6LeakProtectionSubtitle": "Capture IPv6 inside TUN to prevent ISP bypass",
+  "killSwitch": "Kill Switch & Always-On Guard",
+  "killSwitchSubtitle": "Hold TUN interface during reconnects to stop leaks",
+  "killSwitchGuide": "Open Android Always-On VPN Settings",
+  "killSwitchGuideSubtitle": "Enable \"Always-on VPN\" and \"Block connections without VPN\"",
+  "darkMode": "Dark Theme",
+  "darkModeSubtitle": "Low GPU overhead dark-first interface",
+  "language": "Language",
+  "diagnostics": "Diagnostics & Security Posture",
+  "diagnosticsSubtitle": "Zero sensitive data exposed",
+  "nativeCoreStatus": "Native Core",
+  "coreBundled": "libbox.aar bundled",
+  "coreStub": "Stub mode (add libbox.aar)",
+  "httpsOnlyError": "Only HTTPS URLs are permitted.",
+  "syncComplete": "Synced {working} working server(s).",
+  "@syncComplete": {
+    "placeholders": {
+      "working": { "type": "int" }
+    }
+  },
+  "syncFailed": "Subscription update failed. Keeping cached servers.",
+  "vpnPermissionDenied": "VPN permission was denied.",
+  "loadLow": "Low",
+  "loadMedium": "Medium",
+  "loadHigh": "High",
+  "offline": "Offline",
+  "close": "Close",
+  "delete": "Delete",
+  "clearAll": "Clear",
+  "copySafe": "Security Verified",
+  "autoSyncLabel": "Auto-Sync",
+  "repoVersionLabel": "Repo v{version}",
+  "@repoVersionLabel": {
+    "placeholders": {
+      "version": { "type": "String" }
+    }
+  },
+  "lastSyncedLabel": "Last synced: {time}",
+  "@lastSyncedLabel": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "manualRefresh": "Refresh",
+  "syncUpToDate": "Already up to date (304)",
+  "serverUpdatedBanner": "Server updated — your active node was removed from the list.",
+  "switchServerAction": "Switch",
+  "keepCurrentAction": "Keep current"
+}
